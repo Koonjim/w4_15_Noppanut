@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "691210981259",
+    "project_id": "w4-noppanut",
+    "storage_bucket": "w4-noppanut.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:691210981259:android:d96476bd300e5cc9a0298e",
+        "android_client_info": {
+          "package_name": "com.example.w4_15_noppanut"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9QBjZU4DK-jFy20zNdaawyrcOXwDkqCs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
